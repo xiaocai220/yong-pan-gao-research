@@ -186,5 +186,45 @@
     "mode chirality",
     "whispering-gallery microresonators"
   ]
+},
+{
+  "slug": "optomechanical-mode-transition",
+  "key": "Gao2019ModeTransition",
+  "title": "Optomechanically Induced Mode Transition and Spectrum Enhancement in a Microresonator System",
+  "authors": [
+    "Yong-Pan Gao",
+    "Zhong-Xiao Wang",
+    "Xiao-Fei Liu",
+    "Tie-Jun Wang",
+    "Chuan Wang"
+  ],
+  "journal": "Annalen der Physik",
+  "year": "2019",
+  "volume": "531",
+  "issue": "7",
+  "pages": "1800419",
+  "doi": "10.1002/andp.201800419",
+  "preprint": null,
+  "source": "https://onlinelibrary.wiley.com/doi/10.1002/andp.201800419",
+  "topic": "Optomechanical spectral control",
+  "heading": "Mechanical-bandwidth filtering and tunable transparency",
+  "question": "How can a mechanical mode narrow an optical spectrum and control the transition between transparency and absorption?",
+  "zhHeading": "机械模如何压窄光谱并调控透明与吸收转换？",
+  "summary": "This analytical study models a microresonator with two optical modes and one mechanical mode. Mechanical filtering makes the optical spectral width approach the mechanical bandwidth, while waveguide coupling tunes the response between optomechanically induced transparency and absorption. The model also predicts controllable nonreciprocal excitation.",
+  "zh": "这项解析研究考察支持两个光学模和一个机械模的微腔。机械模的滤波作用使光学谱宽接近机械带宽；调节微腔与波导的耦合可在光力诱导透明和吸收之间切换，模型还预测了可控的非互易激发。",
+  "contexts": [
+    "Mechanical-bandwidth optical filtering",
+    "Waveguide-coupling control of transparency and absorption",
+    "Nonreciprocal excitation in optomechanical microresonators"
+  ],
+  "boundary": "An analytical model of an optomechanical microresonator. The predicted filtering, transparency-to-absorption transition and directional response depend on the model parameters; this summary does not claim an experimental device demonstration.",
+  "version": "First published online on 27 February 2019. The final citation is Annalen der Physik 531(7), article 1800419; this is an article number, not a page range.",
+  "keywords": [
+    "optomechanically induced transparency",
+    "optomechanically induced absorption",
+    "mechanical filtering",
+    "optical spectral width",
+    "nonreciprocal excitation"
+  ]
 }
 ]
