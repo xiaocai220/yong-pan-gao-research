@@ -226,5 +226,45 @@
     "optical spectral width",
     "nonreciprocal excitation"
   ]
+},
+{
+  "slug": "phase-coupled-optical-diode",
+  "key": "Gao2017PhaseCoupledDiode",
+  "title": "Phase-coupled optical diode based on PT symmetric system",
+  "authors": [
+    "Yong-Pan Gao",
+    "Cong Cao",
+    "Yong Zhang",
+    "Tie-Jun Wang",
+    "Chuan Wang"
+  ],
+  "journal": "Optics Communications",
+  "year": "2017",
+  "volume": "383",
+  "issue": null,
+  "pages": "238–243",
+  "doi": "10.1016/j.optcom.2016.09.017",
+  "preprint": null,
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0030401816307921",
+  "topic": "PT-symmetric plasmonics",
+  "heading": "Phase-controlled asymmetric transmission in gain–loss resonators",
+  "question": "How can coupling phase and gain–loss balance control asymmetric plasmonic transmission and comb filtering?",
+  "zhHeading": "耦合相位与增益损耗如何调节非对称传输？",
+  "summary": "This theoretical study uses coupled-mode analysis for a gain cavity and a loss cavity linked to a plasmonic waveguide. It examines how phase and cavity–waveguide coupling control asymmetric transmission and input-field amplification. The model also explores a frequency-comb filtering response through adjustable coupling geometry.",
+  "zh": "这项理论研究以耦合模方法分析与等离激元波导连接的增益腔和损耗腔，讨论相位及腔—波导耦合对非对称传输和输入场放大的调节作用，并探索通过耦合几何参数控制频梳滤波响应。",
+  "contexts": [
+    "Interference-controlled asymmetric plasmonic transmission",
+    "Gain–loss cavity coupling",
+    "Phase-dependent frequency-comb filtering"
+  ],
+  "boundary": "A theoretical proposal, not an experimental device demonstration. The paper distinguishes asymmetric transmission from nonreciprocal optical isolation; the diode-like response should not be described as proof of an optical isolator.",
+  "version": "Published in Optics Communications, volume 383, pages 238–243 (15 January 2017). PT is rendered in plain text here in place of the publisher's mathematical typography.",
+  "keywords": [
+    "PT symmetry",
+    "plasmonic waveguide",
+    "asymmetric transmission",
+    "coupling phase",
+    "optical comb filter"
+  ]
 }
 ]
