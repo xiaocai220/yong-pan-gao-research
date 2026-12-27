@@ -266,5 +266,45 @@
     "coupling phase",
     "optical comb filter"
   ]
+},
+{
+  "slug": "plasmonic-switch",
+  "key": "Gao2015PlasmonicSwitch",
+  "title": "Electronically controlled plasmonic switch using a nanomechanical oscillator and metallic nanoparticle hybrid system",
+  "authors": [
+    "Yong-Pan Gao",
+    "Tie-Jun Wang",
+    "Ling-Yan He",
+    "Yong Zhang",
+    "Chuan Wang"
+  ],
+  "journal": "Laser Physics Letters",
+  "year": "2015",
+  "volume": "12",
+  "issue": "10",
+  "pages": "105202",
+  "doi": "10.1088/1612-2011/12/10/105202",
+  "preprint": null,
+  "source": "https://iopscience.iop.org/article/10.1088/1612-2011/12/10/105202",
+  "topic": "Plasmonic switching",
+  "heading": "Tuning a transparency window with Coulomb coupling",
+  "question": "How can a charged nanomechanical oscillator control light transmission through metal nanoparticles?",
+  "zhHeading": "带电纳米机械振子如何调控等离激元的透射谱？",
+  "summary": "Yong-Pan Gao and colleagues modeled the Coulomb interaction between a charged nanomechanical oscillator and metal nanoparticles under optical pumping. Their solution of the quantum Langevin equations predicts a window of mechanically induced transparency in the transmission spectrum. Changing the coupling strength tunes this window, suggesting a way to switch plasmonic signals.",
+  "zh": "高永潘等人研究了光泵浦下带电纳米机械振子与金属纳米颗粒之间的库仑相互作用。量子朗之万方程的解表明，透射谱中会出现机械诱导的透明窗口。调节耦合强度可改变这一窗口，作者据此提出了控制等离激元信号通断的方案。",
+  "contexts": [
+    "Mechanically induced transparency in plasmonic systems",
+    "Coulomb coupling between mechanical motion and nanoparticles",
+    "Transmission control in proposed nanoscale switches"
+  ],
+  "boundary": "The model predicts a tunable transparency window. The authors propose using it as a switch. Assessing device performance would require measurements such as switching speed and efficiency.",
+  "version": "Published on 16 September 2015 in Laser Physics Letters, volume 12, issue 10, article 105202.",
+  "keywords": [
+    "mechanically induced transparency",
+    "plasmonic switch",
+    "Coulomb coupling",
+    "nanomechanical oscillator",
+    "metal nanoparticles"
+  ]
 }
 ]
